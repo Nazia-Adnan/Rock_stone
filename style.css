@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+  
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav{
+    width: 100%;
+    height: 10vh;
+    background-color:#c4b070;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo img{
+    width: 80px;
+
+}
+.navlinks{
+display: flex;
+gap: 20px;
+
+}
+.navlinks a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+
+}
+.navlinks a:hover{
+    color: black;
+
+}
+nav button{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 20px;
+}
+.Hero{
+    width: 100%;
+    height: 80vh;
+    background-image: url(./rocks.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.Hero .left{
+    width: 50%;
+    height:inherit;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.Hero .left h1{
+    font-size: 60px;
+    color: white;
+
+}
+
+
+.Hero .left p{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+
+}
+.Hero .left button{
+    color: white;
+    background-color: #c4b070;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 22px;
+    width: 25%;
+
+}
+.thirdsection{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+.thirdleft{
+    width: 50%;
+    height: 80%;
+    display: flex;
+    justify-content: flex-end;
+}
+.thirdleft img{
+    width: 60%;
+    height: 100%;
+  
+
+}
+.thirdright{
+    width: 50%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+}
+.thirdright h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+
+}
+.thirdright p{
+    font-size: 20px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.thirdright button{
+border: none;
+outline: none;
+color: white;
+background-color: black;
+border-radius: 10px;
+width: 100px;
+padding: 10px 20px;
+font-size: 20px;
+}
+.fourthsection{
+    width: 100%;
+    height: auto;
+    background-color: #efefef;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.fourthsection h1{
+    font-size: 40px;
+    color: black;
+    margin-bottom: 20px;
+
+}
+.fourthpara{
+    width: 50%;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.fourthcontainer{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+
+}
+.card{
+    width: 25%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+
+}
+.card img{
+    width: 100%;
+    height: 80%;
+    margin-bottom: 10px;
+
+}
+.card p{
+    font-size: 25px;
+    font-weight: 600;
+    color: #c4b070;
+    
+
+}
+.fifthsection{
+    width: 100%;
+    height: 60;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.fifthsection h1{
+    color: black;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 60%;
+
+}
+.formfield{
+    width: 100;
+    display: flex;
+    gap: 10px;
+
+}
+.formfield input{
+    width: 50%;
+    background-color: #e2e8ed;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+textarea{
+    width: 100%;
+    background-color: #e2e8ed;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    resize: none;
+    height: 200px;
+
+
+}
+form button{
+    padding: 15px 30px;
+    background-color: #233141;
+    border: none;
+    color: white;
+    font-size: 20px;
+    width: 100%;
+
+}
+
